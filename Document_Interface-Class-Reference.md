@@ -6,30 +6,30 @@ Interface for comunicate plugins.
 
 
 <p></p>
-<table class="memberdecls">
+<table>
 <tr><td colspan="2"><h2><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#a5271204a559cfbac4a021977485a0008">~Document_Interface</a> ()</td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#a6bb098fc42f043f221dd572d52c921dd">addPoint</a> (QPointF *start)=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5271204a559cfbac4a021977485a0008">~Document_Interface</a> ()</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6bb098fc42f043f221dd572d52c921dd">addPoint</a> (QPointF *start)=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Add point entity to current document.  <a href="#a6bb098fc42f043f221dd572d52c921dd"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#a238743575832ff89cc55fa107251010c">addLine</a> (QPointF *start, QPointF *end)=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a238743575832ff89cc55fa107251010c">addLine</a> (QPointF *start, QPointF *end)=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Add line entity to current document.  <a href="#a238743575832ff89cc55fa107251010c"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#acd46b66d8b4322106e37a1a370866d11">addText</a> (QString txt, QString sty, QPointF *start, double height, double angle, <a class="el" href="../../d4/dd1/namespace_d_p_i.html#aff764974d212ea591a12087534048a98">DPI::HAlign</a> ha, <a class="el" href="../../d4/dd1/namespace_d_p_i.html#af95dfb0901b75c780d58a416ac763c3b">DPI::VAlign</a> va)=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href=".#acd46b66d8b4322106e37a1a370866d11">addText</a> (QString txt, QString sty, QPointF *start, double height, double angle, DPI::HAlign ha, DPI::VAlign va)=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Add text entity to current document.  <a href="#acd46b66d8b4322106e37a1a370866d11"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#a32cb7bf0798d060e3ed06dcfe470303c">setLayer</a> (QString name)=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32cb7bf0798d060e3ed06dcfe470303c">setLayer</a> (QString name)=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the current layer in current document.  <a href="#a32cb7bf0798d060e3ed06dcfe470303c"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#a74ec266e1a3b9c354e0812d34d62ac99">getCurrentLayer</a> ()=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74ec266e1a3b9c354e0812d34d62ac99">getCurrentLayer</a> ()=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current layer in current document.  <a href="#a74ec266e1a3b9c354e0812d34d62ac99"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#accafc3c2812bbe033a6b8d073ad4e08e">getPoint</a> (QPointF *point, const QString &amp;mesage=&quot;&quot;, QPointF *base=0)=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href=".#accafc3c2812bbe033a6b8d073ad4e08e">getPoint</a> (QPointF *point, const QString &amp;mesage=&quot;&quot;, QPointF *base=0)=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a point.  <a href="#accafc3c2812bbe033a6b8d073ad4e08e"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="../../d8/d02/class_plug___entity.html">Plug_Entity</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#a7308de4c648f7d50f16b80409a96e219">getEnt</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="Plug_Entity-Class-Reference.html">Plug_Entity</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7308de4c648f7d50f16b80409a96e219">getEnt</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Select a entity.  <a href="#a7308de4c648f7d50f16b80409a96e219"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual QList&lt; <a class="el" href="../../d8/d02/class_plug___entity.html">Plug_Entity</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/dfe/class_document___interface.html#a98f11873900dcf95f64dad6325d70a9b">getSelect</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
+<tr><td class="memItemLeft" align="right" valign="top">virtual QList&lt; <a class="el" href="Plug_Entity-Class-Reference.html">Plug_Entity</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98f11873900dcf95f64dad6325d70a9b">getSelect</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
 <tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets a entities selection.  <a href="#a98f11873900dcf95f64dad6325d70a9b"></a><br/></td></tr>
 </table>
 <hr/><a name="details" id="details"></a><h2>Detailed Description</h2>
 <div class="textblock"><p>Interface for comunicate plugins. </p>
-<p>Class for comunicate plugins with document (drawing). TODO: implementation of addCircle, addLine etc. implementation of getSelSingle change <a class="el" href="../../d8/dfe/class_document___interface.html#a98f11873900dcf95f64dad6325d70a9b" title="Gets a entities selection.">getSelect()</a> to receive a QList pointer and return bool memory assignation and cleanup in plugin </p>
+<p>Class for comunicate plugins with document (drawing). TODO: implementation of addCircle, addLine etc. implementation of getSelSingle change <a class="el" href="#a98f11873900dcf95f64dad6325d70a9b" title="Gets a entities selection.">getSelect()</a> to receive a QList pointer and return bool memory assignation and cleanup in plugin </p>
 <dl class="author"><dt><b>Author:</b></dt><dd>Rallaz </dd></dl>
 
 <p>Definition at line <a class="el" href="../../de/da9/document__interface_8h_source.html#l00151">151</a> of file <a class="el" href="../../de/da9/document__interface_8h_source.html">document_interface.h</a>.</p>
