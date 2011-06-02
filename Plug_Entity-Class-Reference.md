@@ -1,38 +1,32 @@
-<div class="header">
-  <div class="summary">
-<a href="#pub-methods">Public Member Functions</a>  </div>
-  <div class="headertitle">
-<div class="title">Plug_Entity Class Reference</div>  </div>
-</div>
-<div class="contents">
-<!-- doxytag: class="Plug_Entity" -->
-<p>Wrapper for acces entities from plugins.  
- <a href="../../d8/d02/class_plug___entity.html#details">More...</a></p>
+# Plug_Entity Class Reference
+### Wrapper for acces entities from plugins.  
+<a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="../../de/da9/document__interface_8h_source.html">document_interface.h</a>&gt;</code></p>
+<p><code>#include &lt;document_interface.h</a>&gt;</code></p>
 
-<p><a href="../../d9/d71/class_plug___entity-members.html">List of all members.</a></p>
 <table class="memberdecls">
-<tr><td colspan="2"><h2><a name="pub-methods"></a>
-Public Member Functions</h2></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d02/class_plug___entity.html#a7186c81063debb130e4eb2a6819f66ec">~Plug_Entity</a> ()</td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d02/class_plug___entity.html#a3e2acf80beecc81e0e7596bf782b869a">getData</a> (QHash&lt; int, QVariant &gt; *data)=0</td></tr>
-<tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtain the entity data.  <a href="#a3e2acf80beecc81e0e7596bf782b869a"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d02/class_plug___entity.html#a83b1ec84b81854d4fb8099d95930397b">move</a> (QPointF offset)=0</td></tr>
-<tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the entity.  <a href="#a83b1ec84b81854d4fb8099d95930397b"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d02/class_plug___entity.html#a2a4a27a59029c7c43f6ee7750db1d4af">rotate</a> (QPointF center, double angle)=0</td></tr>
-<tr><td class="mdescLeft">&#160;</td><td class="mdescRight">rotate the entity.  <a href="#a2a4a27a59029c7c43f6ee7750db1d4af"></a><br/></td></tr>
-<tr><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d02/class_plug___entity.html#a93f8d76ad98f7f5b0f24f111681c31a4">scale</a> (QPointF center, QPointF factor)=0</td></tr>
-<tr><td class="mdescLeft">&#160;</td><td class="mdescRight">Scale the entity.  <a href="#a93f8d76ad98f7f5b0f24f111681c31a4"></a><br/></td></tr>
+<tr><td colspan="2"><h2>Public Member Functions</h2></td></tr>
+<tr><td>virtual</td><td><a href="#a7186c81063debb130e4eb2a6819f66ec">~Plug_Entity</a> ()</td></tr>
+<tr><td>virtual void</td><td><a href="#a3e2acf80beecc81e0e7596bf782b869a">getData</a> (QHash&lt; int, QVariant &gt; *data)=0</td></tr>
+<tr><td></td><td>Obtain the entity data.  <a href="#a3e2acf80beecc81e0e7596bf782b869a"></a><br/></td></tr>
+<tr><td>virtual void</td><td><a href="#a83b1ec84b81854d4fb8099d95930397b">move</a> (QPointF offset)=0</td></tr>
+<tr><td></td><td>Move the entity.<br/></td></tr>
+<tr><td>virtual void</td><td><a href="#a2a4a27a59029c7c43f6ee7750db1d4af">rotate</a> (QPointF center, double angle)=0</td></tr>
+<tr><td></td><td>rotate the entity.<br/></td></tr>
+<tr><td>virtual void</td><td><a href="#a93f8d76ad98f7f5b0f24f111681c31a4">scale</a> (QPointF center, QPointF factor)=0</td></tr>
+<tr><td></td><td>Scale the entity.<br/></td></tr>
 </table>
-<hr/><a name="details" id="details"></a><h2>Detailed Description</h2>
+<hr/><aid="details"></a><h2>Detailed Description</h2>
 <div class="textblock"><p>Wrapper for acces entities from plugins. </p>
-<p>Wrapper class for create, acces and modify entities from plugins. TODO: terminate acces function -&gt; <a class="el" href="../../d8/d02/class_plug___entity.html#a3e2acf80beecc81e0e7596bf782b869a" title="Obtain the entity data.">getData()</a> implementation of modify function -&gt; modData() implementation of create function -&gt; createData() </p>
+<p>Wrapper class for create, acces and modify entities from plugins. 
+<p>TODO: terminate acces function -&gt; <a href="#a3e2acf80beecc81e0e7596bf782b869a" title="Obtain the entity data.">getData()</a> </p>
+<p>implementation of modify function -&gt; modData() </p>
+<p>implementation of create function -&gt; createData() </p>
 <dl class="author"><dt><b>Author:</b></dt><dd>Rallaz </dd></dl>
 
-<p>Definition at line <a class="el" href="../../de/da9/document__interface_8h_source.html#l00112">112</a> of file <a class="el" href="../../de/da9/document__interface_8h_source.html">document_interface.h</a>.</p>
+<p>Definition at line 112 of file document_interface.h</p>
 </div><hr/><h2>Constructor &amp; Destructor Documentation</h2>
-<a class="anchor" id="a7186c81063debb130e4eb2a6819f66ec"></a><!-- doxytag: member="Plug_Entity::~Plug_Entity" ref="a7186c81063debb130e4eb2a6819f66ec" args="()" -->
+<a id="a7186c81063debb130e4eb2a6819f66ec"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -46,12 +40,12 @@ Public Member Functions</h2></td></tr>
 </div>
 <div class="memdoc">
 
-<p>Definition at line <a class="el" href="../../de/da9/document__interface_8h_source.html#l00115">115</a> of file <a class="el" href="../../de/da9/document__interface_8h_source.html">document_interface.h</a>.</p>
+<p>Definition at line 115 of file document_interface.h</p>
+</div>
+</div>
 
-</div>
-</div>
 <hr/><h2>Member Function Documentation</h2>
-<a class="anchor" id="a3e2acf80beecc81e0e7596bf782b869a"></a><!-- doxytag: member="Plug_Entity::getData" ref="a3e2acf80beecc81e0e7596bf782b869a" args="(QHash&lt; int, QVariant &gt; *data)=0" -->
+<a id="a3e2acf80beecc81e0e7596bf782b869a"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -73,10 +67,11 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
+</div>
+</div>
 
-</div>
-</div>
-<a class="anchor" id="a83b1ec84b81854d4fb8099d95930397b"></a><!-- doxytag: member="Plug_Entity::move" ref="a83b1ec84b81854d4fb8099d95930397b" args="(QPointF offset)=0" -->
+<hr>
+<a id="a83b1ec84b81854d4fb8099d95930397b"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -98,10 +93,10 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-
 </div>
 </div>
-<a class="anchor" id="a2a4a27a59029c7c43f6ee7750db1d4af"></a><!-- doxytag: member="Plug_Entity::rotate" ref="a2a4a27a59029c7c43f6ee7750db1d4af" args="(QPointF center, double angle)=0" -->
+<hr>
+<a id="a2a4a27a59029c7c43f6ee7750db1d4af"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -134,10 +129,10 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-
 </div>
 </div>
-<a class="anchor" id="a93f8d76ad98f7f5b0f24f111681c31a4"></a><!-- doxytag: member="Plug_Entity::scale" ref="a93f8d76ad98f7f5b0f24f111681c31a4" args="(QPointF center, QPointF factor)=0" -->
+<hr>
+<a id="a93f8d76ad98f7f5b0f24f111681c31a4"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -170,14 +165,14 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
+</div>
+</div>
 
-</div>
-</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li>src/plugins/document_interface.h</li>
 </ul>
 </div>
 
 
-<hr class="footer"/><address class="footer"><small>Generated on Wed Jun 1 2011 18:49:24 for LibreCAD by&#160;
-<a href="http://www.doxygen.org/index.html">doxygen</a> 1.7.4 </small></address>
+<hr><small>Generated on Wed Jun 1 2011 18:49:24 for LibreCAD by 
+<a href="http://www.doxygen.org/index.html">doxygen</a> 1.7.4 </small><
