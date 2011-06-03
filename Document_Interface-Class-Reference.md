@@ -197,7 +197,7 @@
 </div>
 </div>
 <hr/>
-<a class="anchor" id="a74ec266e1a3b9c354e0812d34d62ac99"></a>
+<a name="a74ec266e1a3b9c354e0812d34d62ac99"></a>
 <div class="memitem">
 <div class="memproto">
       <table>
@@ -224,7 +224,7 @@
 <div class="memproto">
       <table>
         <tr>
-          <td class="memname">virtual <a  href="Plug_Entity-Class-Reference.html">Plug_Entity</a>* Document_Interface::getEnt </td>
+          <td>virtual <a  href="Plug_Entity-Class-Reference">Plug_Entity</a>* Document_Interface::getEnt </td>
           <td>(</td>
           <td>const QString &amp;</td>
           <td><em>mesage</em> = <code>&quot;&quot;</code></td><td>)</td>
@@ -235,14 +235,14 @@
 <div class="memdoc">
 
 <p>Select a entity. </p>
-<p>Prompt message or a default message to the user asking for a sigle selection. You can delete the <a href="Plug_Entity-Class-Reference.html" title="Wrapper for acces entities from plugins.">Plug_Entity</a> wen no more needed. </p>
+<p>Prompt message or a default message to the user asking for a sigle selection. You can delete the <a href="Plug_Entity-Class-Reference" title="Wrapper for acces entities from plugins.">Plug_Entity</a> wen no more needed. </p>
 <dl><dt><b>Parameters:</b></dt><dd>
   <table class="params">
     <tr><td class="paramname">mesage</td><td>an optional QString with prompt message. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="return"><dt><b>Returns:</b></dt><dd>a <a href="Plug_Entity-Class-Reference.html" title="Wrapper for acces entities from plugins.">Plug_Entity</a> handle the selected entity or NULL. </dd></dl>
+<dl class="return"><dt><b>Returns:</b></dt><dd>a <a href="Plug_Entity-Class-Reference" title="Wrapper for acces entities from plugins.">Plug_Entity</a> handle the selected entity or NULL. </dd></dl>
 
 <p>Implemented in Doc_plugin_interface</p>
 </div>
@@ -302,7 +302,7 @@ false if fail, i.e. user cancel. </dd></dl>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td>virtual QList&lt;<a href="Plug_Entity-Class-Reference.html">Plug_Entity</a> *&gt; Document_Interface::getSelect </td>
+          <td>virtual QList&lt;<a href="Plug_Entity-Class-Reference">Plug_Entity</a> *&gt; Document_Interface::getSelect </td>
           <td>(</td>
           <td class="paramtype">const QString &amp;&#160;</td>
           <td class="paramname"><em>mesage</em> = <code>&quot;&quot;</code></td><td>)</td>
@@ -313,20 +313,20 @@ false if fail, i.e. user cancel. </dd></dl>
 <div class="memdoc">
 
 <p>Gets a entities selection. </p>
-<p>Prompt message or an default message to the user asking for a selection. You can delete all, the <a href="Plug_Entity-Class-Reference.html" title="Wrapper for acces entities from plugins.">Plug_Entity</a> and the returned QList wen no more needed. </p>
+<p>Prompt message or an default message to the user asking for a selection. You can delete all, the <a href="Plug_Entity-Class-Reference" title="Wrapper for acces entities from plugins.">Plug_Entity</a> and the returned QList wen no more needed. </p>
 <dl><dt><b>Parameters:</b></dt><dd>
   <table class="params">
     <tr><td>mesage</td><td>an optional QString with prompt message. </td></tr>
   </table>
   </dd>
 </dl>
-<dl class="return"><dt><b>Returns:</b></dt><dd>a QList of poiters to <a href="Plug_Entity-Class-Reference.html" title="Wrapper for acces entities from plugins.">Plug_Entity</a> handled the selected entites or an empty QList. </dd></dl>
+<dl class="return"><dt><b>Returns:</b></dt><dd>a QList of poiters to <a href="Plug_Entity-Class-Reference" title="Wrapper for acces entities from plugins.">Plug_Entity</a> handled the selected entites or an empty QList. </dd></dl>
 
 <p>Implemented in Doc_plugin_interface</p>
 </div>
 </div>
 <hr/>
-<a class="anchor" id="a32cb7bf0798d060e3ed06dcfe470303c"></a>
+<a name="a32cb7bf0798d060e3ed06dcfe470303c"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
