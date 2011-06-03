@@ -11,7 +11,7 @@
 <tr><td></td><td>Add point entity to current document.</td></tr>
 <tr><td>virtual void</td><td><a href="#a238743575832ff89cc55fa107251010c">addLine</a> (QPointF *start, QPointF *end)=0</td></tr>
 <tr><td></td><td>Add line entity to current document.</td></tr>
-<tr><td>virtual void</td><td><a href=".#acd46b66d8b4322106e37a1a370866d11">addText</a> (QString txt, QString sty, QPointF *start, double height, double angle, DPI::HAlign ha, DPI::VAlign va)=0</td></tr>
+<tr><td>virtual void</td><td><a href="#acd46b66d8b4322106e37a1a370866d11">addText</a> (QString txt, QString sty, QPointF *start, double height, double angle, DPI::HAlign ha, DPI::VAlign va)=0</td></tr>
 <tr><td></td><td>Add text entity to current document.</td></tr>
 <tr><td>virtual void</td><td><a href="#a32cb7bf0798d060e3ed06dcfe470303c">setLayer</a> (QString name)=0</td></tr>
 <tr><td></td><td>Set the current layer in current document.</td></tr>
@@ -19,9 +19,9 @@
 <tr><td></td><td>Get the current layer in current document.</td></tr>
 <tr><td>virtual bool</td><td><a href="#accafc3c2812bbe033a6b8d073ad4e08e">getPoint</a> (QPointF *point, const QString &amp;mesage=&quot;&quot;, QPointF *base=0)=0</td></tr>
 <tr><td></td><td>Gets a point.  <a href="#accafc3c2812bbe033a6b8d073ad4e08e"></a></td></tr>
-<tr><td>virtual <a href="Plug_Entity-Class-Reference.html">Plug_Entity</a> *</td><td><a href="#a7308de4c648f7d50f16b80409a96e219">getEnt</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
+<tr><td>virtual <a href="Plug_Entity-Class-Reference">Plug_Entity</a> *</td><td><a href="#a7308de4c648f7d50f16b80409a96e219">getEnt</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
 <tr><td></td><td>Select a entity.</td></tr>
-<tr><td>virtual QList&lt; <a href="Plug_Entity-Class-Reference.html">Plug_Entity</a> * &gt;</td><td><a href="#a98f11873900dcf95f64dad6325d70a9b">getSelect</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
+<tr><td>virtual QList&lt; <a href="Plug_Entity-Class-Reference">Plug_Entity</a> * &gt;</td><td><a href="#a98f11873900dcf95f64dad6325d70a9b">getSelect</a> (const QString &amp;mesage=&quot;&quot;)=0</td></tr>
 <tr><td></td><td>Gets a entities selection.</td></tr>
 </table>
 
@@ -37,7 +37,7 @@
 <dl><dt><b>Author:</b></dt><dd>Rallaz </dd></dl>
 
 </div><hr/><h2>Constructor &amp; Destructor Documentation</h2>
-<a id="a5271204a559cfbac4a021977485a0008"></a>
+<a name="a5271204a559cfbac4a021977485a0008"></a>
 <div class="memitem">
 <div class="memproto">
       <table>
@@ -56,7 +56,7 @@
 </div>
 </div>
 <hr/><h2>Member Function Documentation</h2>
-<a id="a238743575832ff89cc55fa107251010c"></a>
+<a name="a238743575832ff89cc55fa107251010c"></a>
 <div class="memitem">
 <div class="memproto">
       <table>
@@ -95,7 +95,7 @@
 </div>
 </div>
 <hr/>
-<a id="a6bb098fc42f043f221dd572d52c921dd"></a>
+<a name="a6bb098fc42f043f221dd572d52c921dd"></a>
 <div class="memitem">
 <div class="memproto">
       <table>
@@ -123,7 +123,7 @@
 </div>
 </div>
 <hr/>
-<a id="acd46b66d8b4322106e37a1a370866d11"></a>
+<a name="acd46b66d8b4322106e37a1a370866d11"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -219,7 +219,7 @@
 </div>
 </div>
 <hr/>
-<a id="a7308de4c648f7d50f16b80409a96e219"></a>
+<a name="a7308de4c648f7d50f16b80409a96e219"></a>
 <div class="memitem">
 <div class="memproto">
       <table>
@@ -248,7 +248,7 @@
 </div>
 </div>
 <hr/>
-<a id="accafc3c2812bbe033a6b8d073ad4e08e"></a>
+<a name="accafc3c2812bbe033a6b8d073ad4e08e"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -297,7 +297,7 @@ false if fail, i.e. user cancel. </dd></dl>
 </div>
 </div>
 <hr/>
-<a id="a98f11873900dcf95f64dad6325d70a9b"></a>
+<a name="a98f11873900dcf95f64dad6325d70a9b"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
