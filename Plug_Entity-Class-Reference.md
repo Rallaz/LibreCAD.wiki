@@ -16,7 +16,7 @@
 <tr><td>virtual void</td><td><a href="#a93f8d76ad98f7f5b0f24f111681c31a4">scale</a> (QPointF center, QPointF factor)=0</td></tr>
 <tr><td></td><td>Scale the entity.<br/></td></tr>
 </table>
-<hr/><aid="details"></a><h2>Detailed Description</h2>
+<hr/><a name="details"></a><h2>Detailed Description</h2>
 <div class="textblock"><p>Wrapper for acces entities from plugins. </p>
 <p>Wrapper class for create, acces and modify entities from plugins. 
 <p>TODO: terminate acces function -&gt; <a href="#a3e2acf80beecc81e0e7596bf782b869a" title="Obtain the entity data.">getData()</a> </p>
@@ -26,7 +26,7 @@
 
 <p>Definition at line 112 of file document_interface.h</p>
 </div><hr/><h2>Constructor &amp; Destructor Documentation</h2>
-<a id="a7186c81063debb130e4eb2a6819f66ec"></a>
+<a name="a7186c81063debb130e4eb2a6819f66ec"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -45,7 +45,7 @@
 </div>
 
 <hr/><h2>Member Function Documentation</h2>
-<a id="a3e2acf80beecc81e0e7596bf782b869a"></a>
+<a name="a3e2acf80beecc81e0e7596bf782b869a"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -71,7 +71,7 @@
 </div>
 
 <hr>
-<a id="a83b1ec84b81854d4fb8099d95930397b"></a>
+<a name="a83b1ec84b81854d4fb8099d95930397b"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -96,7 +96,7 @@
 </div>
 </div>
 <hr>
-<a id="a2a4a27a59029c7c43f6ee7750db1d4af"></a>
+<a name="a2a4a27a59029c7c43f6ee7750db1d4af"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
@@ -132,7 +132,7 @@
 </div>
 </div>
 <hr>
-<a id="a93f8d76ad98f7f5b0f24f111681c31a4"></a>
+<a name="a93f8d76ad98f7f5b0f24f111681c31a4"></a>
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
