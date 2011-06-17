@@ -43,7 +43,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Factory/x86_64/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Factory/noarch/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
 
-<tr><td>Fedora Tumbleweed &sp</td>
+<tr><td>Fedora Tumbleweed </td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/i586/librecad-1.0.0rc1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/x86_64/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/noarch/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
