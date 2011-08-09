@@ -4,29 +4,29 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td>Fedora 14</td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_14/i386/librecad-1.0.0rc1-1.1.i386.rpm"> i386 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_14/x86_64/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_14/i386/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_14/noarch/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
 
 <tr><td>Fedora 15</td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_15/i386/librecad-1.0.0rc1-1.1.i386.rpm"> i386 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_15/x86_64/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_15/i386/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_15/noarch/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
 
 <tr><td>Mandriva 2009.1</td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2009.1/i586/librecad-1.0.0rc1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2009.1/x86_64/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2009.1/i586/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2009.1/noarch/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td>
 </tr>
 
 <tr><td>Mandriva 2010</td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010/i586/librecad-1.0.0rc1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010/x86_64/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010/i586/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010/noarch/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td>
 </tr>
 
 <tr><td>Mandriva 2010.1</td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/i586/librecad-1.0.0rc1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/x86_64/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/i586/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/noarch/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
 
 <tr><td>openSUSE 11.3</td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_11.3/i586/librecad-1.0.0rc1-1.1.i586.rpm"> i586 </a></td>
