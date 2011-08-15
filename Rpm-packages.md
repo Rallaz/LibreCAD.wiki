@@ -1,4 +1,4 @@
-# LibreCAD RC1 rpm packages
+# LibreCAD rpm packages
 parts rpm package is not necessary, it contains the LibreCAD example blocks
 <table>
 <tr><td colspan="4"><h3>LibreCAD 1.0.0 RC1</h3></td></tr>
@@ -49,4 +49,6 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0RC1/openSUSE_Tumbleweed/librecad-1.0.0rc1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0RC1/openSUSE_Tumbleweed/librecad-parts-1.0.0rc1-1.1.noarch.rpm"> parts </a></td></tr>
 <tr><td colspan="3">source package for all distributions</td><td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0RC1/SRPMS/librecad-1.0.0rc1-1.1.src.rpm"> src.rpm </a></td></tr>
+<tr><td colspan="4">Older versions, all distributions:</td></tr>
+<tr><td colspan="4"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0RC1"> LibreCAD-1.0.0RC1 </a></td></tr>
 </table>
