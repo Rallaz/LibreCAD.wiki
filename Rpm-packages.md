@@ -50,10 +50,10 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_11.4/librecad-1.0.0rc4-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_11.4/librecad-parts-1.0.0rc4-1.1.noarch.rpm"> parts </a></td></tr>
 
-<tr><td>openSUSE Factory</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_Factory/librecad-1.0.0rc4-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_Factory/librecad-1.0.0rc4-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_Factory/librecad-parts-1.0.0rc4-1.1.noarch.rpm"> parts </a></td></tr>
+<tr><td>openSUSE 12.1</td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_12.1/librecad-1.0.0rc4-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_12.1/librecad-1.0.0rc4-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_12.1/librecad-parts-1.0.0rc4-1.1.noarch.rpm"> parts </a></td></tr>
 
 <tr><td>openSUSE Tumbleweed </td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4/openSUSE_Tumbleweed/librecad-1.0.0rc4-1.1.i586.rpm"> i586 </a></td>
