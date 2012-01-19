@@ -1,0 +1,28 @@
+LibreCAD Font File explanation.
+
+The header of file is self-documented
+
+below a explanation of a glyph definition:
+
+    [0041] A
+    0.0000,0.0000;3.0000,9.0000;6.0000,9.000
+    1.0800,2.5500;4.7300,2.5500
+
+
+line 1 => utf-8 code + letter
+line 2 & 3 =>sequence like polyline vertex with ";" seperating vertex
+and "," separating x,y coords. One polyline definition in each line of text
+
+    [0066] f
+    1,0;1,7.5;2.5,9,A-0.414214;3,9
+    0,6;3,6
+
+line 2  =>sequence like polyline vertex with ";" seperating vertex and
+"," separating x,y coords, if there is a third field prefixed with "A"
+this field is a polyline bulge
+
+    [00C1] Á
+    C0041
+    2.000000,9.0000,4.0000,10.0000
+
+line 2  =>copy defined char 0041 "A" as a nested block
