@@ -10,7 +10,8 @@ below a explanation of a glyph definition:
 
 
 line 1 => utf-8 code + letter
-line 2 & 3 =>sequence like polyline vertex with ";" seperating vertex
+
+line 2 & 3 =>sequence like polyline vertex with ";" separating vertex
 and "," separating x,y coords. One polyline definition in each line of text
 
     [0066] f
@@ -29,7 +30,7 @@ line 2  =>copy defined char 0041 "A" as a nested block
 
 Notes about arc bulge:
 The bulge is the tangent of 1/4 of the arc angle.
-If bulge is positive the arc included angle is clockwise.
+If bulge is positive the arc included angle is counter-clockwise.
 
 For code to calculate center, radius and included angle you can see the function, in file src/lib/engine/rs_polyline.cpp:
 
