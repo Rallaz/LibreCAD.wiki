@@ -19,10 +19,33 @@ and "," separating x,y coords. One polyline definition in each line of text
 
 line 2  =>sequence like polyline vertex with ";" seperating vertex and
 "," separating x,y coords, if there is a third field prefixed with "A"
-this field is a polyline bulge
+this field is a polyline bulge (the tangent of 1/4 of the arc angle)
 
     [00C1] Á
     C0041
     2.000000,9.0000,4.0000,10.0000
 
 line 2  =>copy defined char 0041 "A" as a nested block
+
+Notes about arc bulge:
+The bulge is the tangent of 1/4 of the arc angle.
+If bulge is positive the arc included angle is clockwise.
+
+For code to calculate center, radius and included angle you can see the function, in file src/lib/engine/rs_polyline.cpp:
+
+    RS_Entity* RS_Polyline::createVertex(const RS_Vector& v, double bulge, bool prepend)
+
+
+p.e. the formula to calculate the radius is:
+
+A = arctangent(B)*4
+
+R = absolute(D / (sin(A/2)*2) )
+
+where
+
+*  B is bulge
+
+*  D is distance from start to end point
+
+*  R is the calculated radius
