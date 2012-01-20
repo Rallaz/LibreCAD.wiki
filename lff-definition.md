@@ -49,3 +49,21 @@ where
 *  D is distance from start to end point
 
 *  R is the calculated radius
+
+Another formula to calculate the radius:
+
+S = B*d
+
+R = (S*S + d*d) / 2*S
+
+where
+
+*  B is bulge
+
+*  S is the calculated sagitta
+
+*  d is half chord (half of distance from start to end point)
+
+*  R is the calculated radius
+
+
