@@ -55,7 +55,7 @@ Another formula to calculate the radius:
 
 S = B*d
 
-R = (S*S + d*d) / 2*S
+R = (S*S + d*d) / (2*S)
 
 where
 
@@ -67,4 +67,24 @@ where
 
 *  R is the calculated radius
 
+Determining direction:
+In: LastPoint and PrevPoint
+Out: points starting and ending arc 
+ if (B>=0)
+ {
+   startPoint = PrevPoint;
+   endPoint = LastPoint;
+ }       
+ else 
+ {
+    startPoint = LastPoint;
+    endPoint = PrevPoint;
+ }
 
+Calculate center of circle of arc:
+Point Middle = (PrevPoint + LastPoint) /2 
+z - distance from Middle to Center
+z = sqrt(sqr(R)-sqr(d)); //d = D/2
+Center is in distance z from Middle in direction perpendicular to line between startPoint and endPoint
+center.X = middle.X - (endPoint.y-startPoint.y)/d*z;
+center.Y = middle.Y + (endPoint.x-startPoint.x)/d*z;
