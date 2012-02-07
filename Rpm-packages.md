@@ -59,7 +59,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td colspan="2">1.0.0.rc3</td><td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0-rc3"> LibreCAD 1.0.0.rc3 </a></td></tr>
 
 <tr><td colspan="5"><h3>Dependencies need by LibreCAD 1.0.1</h3></td></tr>
-<tr><td></td><td colspan="2">fparser</td><td colspan="2">dxflib</td></tr>
+<tr><td></td><td colspan="2">fparser 4.4.3</td><td colspan="2">dxflib 2.5.0</td></tr>
 <tr><td>Fedora 15</td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/libfparser-4_4_3-4.4.3-1.1.i386.rpm"> i386 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
