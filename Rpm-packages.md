@@ -32,7 +32,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 
 <tr><td colspan="2">Mandriva 2011</td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/librecad-1.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><</td>
+<td></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td>
 </tr>
 
@@ -61,51 +61,65 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td colspan="5"><h3>Dependencies need by LibreCAD 1.0.1</h3></td></tr>
 <tr><td></td><td colspan="2">fparser</td><td colspan="2">dxflib</td></tr>
 <tr><td>Fedora 15</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/librecad-1.0.1-1.1.i386.rpm"> i386 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/librecad-1.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/libfparser-4_4_3-4.4.3-1.1.i386.rpm"> i386 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i386.rpm"> i386 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_15/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>Fedora 16</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_16/librecad-1.0.1-1.1.i386.rpm"> i386 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_16/librecad-1.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_16/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_16/libfparser-4_4_3-4.4.3-1.1.i386.rpm"> i386 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_16/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_16/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i386.rpm"> i386 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Fedora_16/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>Mandriva 2009.1</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/librecad-1.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/librecad-1.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/libfparser-4_4_3-4.4.3-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 </tr>
 
 <tr><td>Mandriva 2010</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/librecad-1.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/librecad-1.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/libfparser-4_4_3-4.4.3-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 </tr>
 
 <tr><td>Mandriva 2010.1</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/librecad-1.0.0-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/librecad-1.0.0-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/librecad-parts-1.0.0-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/libfparser-4_4_3-4.4.3-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
+</tr>
 
 <tr><td>Mandriva 2011</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/librecad-1.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/libfparser-4_4_3-4.4.3-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/MMandriva_2011/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/MMandriva_2011/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 </tr>
 
 <tr><td>openSUSE 11.4</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/librecad-1.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/librecad-1.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libfparser-4_4_3-4.4.3-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
+</tr>
 
 <tr><td>openSUSE 12.1</td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/librecad-1.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/librecad-1.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td></tr>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libfparser-4_4_3-4.4.3-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
+</tr>
 
 <tr><td>openSUSE Tumbleweed </td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/librecad-1.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/librecad-1.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/librecad-parts-1.0.1-1.1.noarch.rpm"> parts </a></td></tr>
-<tr><td>source packages</td><td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/SRPMS/librecad-1.0.1-1.1.src.rpm"> src.rpm </a></td><td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/SRPMS/fparser-4.4.3-1.1.src.rpm"> src.rpm </a></td><td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/SRPMS/dxflib-2.5.0.0.1-1.1.src.rpm"> src.rpm </a></td></tr>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libfparser-4_4_3-4.4.3-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
+</tr>
+
+<tr><td>source packages</td><td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/SRPMS/fparser-4.4.3-1.1.src.rpm"> src.rpm </a></td><td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/SRPMS/dxflib-2.5.0.0.1-1.1.src.rpm"> src.rpm </a></td></tr>
 </table>
