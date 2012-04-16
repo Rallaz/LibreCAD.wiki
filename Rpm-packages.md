@@ -51,7 +51,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_Tumbleweed/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_Tumbleweed/librecad-parts-1.0.2-1.1.noarch.rpm"> parts </a></td></tr>
 
-<tr><td colspan="4">source package for all distributions</td><td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/SRPMS/librecad-1.0.2-1.1.src.rpm"> src.rpm </a></td></tr>
+<tr><td colspan="4">source packages, all versions, all distributions</td><td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-SRPM/"> src.rpm </a></td></tr>
 
 <tr><td colspan="7">Older versions, all distributions:</td></tr>
 <tr><td colspan="3">1.0.1 (requires fparser & dxflib)</td><td colspan="4"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1"> LibreCAD 1.0.1 </a></td></tr>
@@ -135,7 +135,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_Tumbleweed/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td></tr>
 </tr>
 
-<tr><td>source packages</td><td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/SRPMS/fparser-4.4.3-1.1.src.rpm"> src.rpm </a></td>
-<td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/SRPMS/dxflib-2.5.0.0.1-1.1.src.rpm"> src.rpm </a></td>
+<tr><td>source packages</td><td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/libs/SRPMS/fparser-4.4.3-1.1.src.rpm"> src.rpm </a></td>
+<td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/libs/SRPMS/dxflib-2.5.0.0.1-1.1.src.rpm"> src.rpm </a></td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/libs/SRPMS/libmuparser2-2.2.2-1.1.src.rpm"> src.rpm </a></td></tr>
 </table>
