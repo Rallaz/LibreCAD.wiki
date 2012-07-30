@@ -175,8 +175,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_Tumbleweed/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_Tumbleweed/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_Tumbleweed/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_Tumbleweed/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/i686/libdxfrw0-0.5.0-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/x86_64/libdxfrw0-0.5.0-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
