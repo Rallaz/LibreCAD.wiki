@@ -1,6 +1,8 @@
 # LibreCAD rpm packages
 parts rpm package is not necessary, it contains the LibreCAD example blocks
 <table>
+<tr><td colspan="4">source packages, all versions, all distributions</td><td colspan="5"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-SRPM/"> src.rpm </a></td></tr>
+
 <tr><td colspan="9"><h2>LibreCAD 2.0.0 alpha4</h2>requires muparser & libdxfrw (see below) devel packages contains headers to develop plugins</td></tr>
 <tr><td colspan="2">Fedora 16</td>
 <td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_16/i686/librecad-2.0.0alpha4-1.1.i686.rpm"> i686 </a></td>
@@ -82,8 +84,6 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_Tumbleweed/librecad-1.0.2-1.1.i586.rpm"> i586 </a></td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_Tumbleweed/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_Tumbleweed/librecad-parts-1.0.2-1.1.noarch.rpm"> parts </a></td></tr>
-
-<tr><td colspan="4">source packages, all versions, all distributions</td><td colspan="5"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-SRPM/"> src.rpm </a></td></tr>
 
 <tr><td colspan="9">Older versions, all distributions:</td></tr>
 <tr><td colspan="4">1.0.1 (requires fparser & dxflib)</td><td colspan="5"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1"> LibreCAD 1.0.1 </a></td></tr>
