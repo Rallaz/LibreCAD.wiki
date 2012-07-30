@@ -115,8 +115,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2009.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2009.1/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2009.1/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2009.1/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2009.1/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2009.1/i686/libdxfrw0-0.5.0-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2009.1/x86_64/libdxfrw0-0.5.0-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
@@ -125,8 +125,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010/i686/libdxfrw0-0.5.0-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010/x86_64/libdxfrw0-0.5.0-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
@@ -135,8 +135,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2010.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010.1/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010.1/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010.1/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2010.1/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/i686/libdxfrw0-0.5.0-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/x86_64/libdxfrw0-0.5.0-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
@@ -145,8 +145,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/MMandriva_2011/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/MMandriva_2011/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2011/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2011/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2011/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2011/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/i686/libdxfrw0-0.5.0-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/x86_64/libdxfrw0-0.5.0-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
@@ -155,8 +155,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_11.4/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_11.4/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_11.4/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_11.4/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_11.4/i686/libdxfrw0-0.5.0-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_11.4/x86_64/libdxfrw0-0.5.0-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
@@ -165,8 +165,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libfparser-4_4_3-4.4.3-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_12.1/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
-<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_12.1/libmuparser2-2.2.2-1.1.i386.rpm"> x86_64 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_12.1/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_12.1/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/i686/libdxfrw0-0.5.0-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/x86_64/libdxfrw0-0.5.0-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
