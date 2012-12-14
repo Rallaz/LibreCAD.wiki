@@ -123,7 +123,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td colspan="4">1.0.0</td><td colspan="5"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0"> LibreCAD 1.0.0 </a></td></tr>
 <tr><td colspan="4">1.0.0.rc4</td><td colspan="5"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0rc4"> LibreCAD 1.0.0.rc4 </a></td></tr>
 
-<tr><td colspan="9"><h3>Dependencies need by LibreCAD</h3>If not are present in your distribution</td></tr>
+<tr><td colspan="9"><h3>Dependencies needed by LibreCAD</h3>If not are present in your distribution</td></tr>
 <tr><td></td><td colspan="2">fparser 4.4.3</td><td colspan="2">dxflib 2.5.0</td><td colspan="2">muparser 2.2.2</td><td colspan="2">libdxfrw 0.5.5</td></tr>
 
 <tr><td>Fedora 15</td>
