@@ -80,6 +80,11 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/Fedora_16/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/Fedora_16/librecad-parts-1.0.2-1.1.noarch.rpm"> parts </a></td></tr>
 
+<tr><td colspan="2">Fedora 17</td>
+<td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/librecad-1.0.2-1.1.i686.rpm"> i686 </a></td>
+<td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
+<td colspan="3"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/noarch/librecad-parts-1.0.2-1.1.noarch.rpm"> parts </a></td></tr>
+
 <tr><td colspan="2">Mandriva 2009.1</td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/Mandriva_2009.1/librecad-1.0.2-1.1.i586.rpm"> i586 </a></td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/Mandriva_2009.1/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
@@ -145,7 +150,10 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_16/x86_64/libdxfrw0-0.5.6-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>Fedora 17</td>
-<td></td><td></td><td></td><td></td>
+<td></td>
+<td></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/libmuparser2-2.2.2-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/libdxfrw0-0.5.6-1.1.i686.rpm"> i686 </a></td>
