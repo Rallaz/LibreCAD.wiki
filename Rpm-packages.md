@@ -159,7 +159,9 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/libdxfrw0-0.5.6-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>RedHat_RHEL-6</td>
-<td></td><td></td><td></td><td></td>
+<td></td><td></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/RedHat_RHEL-6/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
+<td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/RedHat_RHEL-6/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/i386/libdxfrw0-0.5.6-1.1.i386.rpm"> i386 </a></td>
@@ -226,7 +228,9 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/x86_64/libdxfrw0-0.5.6-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>openSUSE 12.2</td>
-<td></td><td></td><td></td><td></td>
+<td></td><td></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_12.2/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://sourceforge.net/projects/rallaz.u/files/libs/openSUSE_12.2/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/i686/libdxfrw0-0.5.6-1.1.i586.rpm"> i586 </a></td>
