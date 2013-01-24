@@ -118,6 +118,11 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_12.1/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_12.1/librecad-parts-1.0.2-1.1.noarch.rpm"> parts </a></td></tr>
 
+<tr><td colspan="2">openSUSE 12.2</td>
+<td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_12.2/librecad-1.0.2-1.1.i586.rpm"> i586 </a></td>
+<td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_12.2/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
+<td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_12.2/librecad-parts-1.0.2-1.1.noarch.rpm"> parts </a></td></tr>
+
 <tr><td colspan="2">openSUSE Tumbleweed </td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_Tumbleweed/librecad-1.0.2-1.1.i586.rpm"> i586 </a></td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.2/openSUSE_Tumbleweed/librecad-1.0.2-1.1.x86_64.rpm"> x86_64 </a></td>
