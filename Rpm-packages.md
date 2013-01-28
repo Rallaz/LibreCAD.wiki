@@ -19,6 +19,13 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/librecad-devel-2.0.0beta1-1.1.i686.rpm"> i686-devel </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/librecad-devel-2.0.0beta1-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
 
+<tr><td colspan="2">Fedora 18</td>
+<td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/librecad-2.0.0beta1-1.1.i686.rpm"> i686 </a></td>
+<td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/librecad-2.0.0beta1-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/noarch/librecad-parts-2.0.0beta1-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/librecad-devel-2.0.0beta1-1.1.i686.rpm"> i686-devel </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/librecad-devel-2.0.0beta1-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
+
 <tr><td colspan="2">Mandriva 2010.1</td>
 <td colspan="2"><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/i586/librecad-2.0.0beta1-1.1.i586.rpm"> i586 </a></td>
 <td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2010.1/x86_64/librecad-2.0.0beta1-1.1.x86_64.rpm"> x86_64 </a></td>
@@ -162,6 +169,16 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/libdxfrw0-0.5.6-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/libdxfrw0-0.5.6-1.1.x86_64.rpm"> x86_64 </a></td></tr>
+
+<tr><td>Fedora 18</td>
+<td></td>
+<td></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/libmuparser2-2.2.2-1.1.i686.rpm"> i686 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/libdxfrw0-0.5.6-1.1.i686.rpm"> i686 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/libdxfrw0-0.5.6-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>RedHat_RHEL-6</td>
 <td></td><td></td>
