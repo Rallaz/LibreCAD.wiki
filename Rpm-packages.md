@@ -230,9 +230,9 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/x86_64/libdxfrw0-0.5.8-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 <tr><td>openSUSE 12.3</td>
 <td></td><td></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i686/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i586/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i686/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i586/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/x86_64/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i686/libdxfrw0-0.5.8-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/x86_64/libdxfrw0-0.5.8-1.1.x86_64.rpm"> x86_64 </a></td></tr>
