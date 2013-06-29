@@ -4,8 +4,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td colspan="4">source packages, all versions, all distributions</td><td colspan="5"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-SRPM/"> src.rpm </a></td></tr>
 
 <tr><td colspan="9"><h2>LibreCAD 2.0.0 rc1 (Upd. 2013/06/27)</h2>requires muparser & libdxfrw (see below) devel packages contains headers to develop plugins</td></tr>
-librecad-2.0.0rc1.git20130625-1.1.i686.rpm
 
+<tr><td colspan="2">Fedora 17</td>
 <td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/librecad-2.0.0rc1.git20130625-1.1.i686.rpm"> i686 </a></td>
 <td colspan="2"><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/librecad-2.0.0rc1.git20130625-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/noarch/librecad-parts-2.0.0rc1.git20130625-1.1.noarch.rpm"> parts </a></td>
