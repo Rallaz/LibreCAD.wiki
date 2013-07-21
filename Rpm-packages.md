@@ -156,7 +156,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_11.4/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td></td>
 <td></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_11.4/i586/libdxfrw0-0.5.9-1.1.i686.rpm"> i586 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_11.4/i586/libdxfrw0-0.5.9-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_11.4/x86_64/libdxfrw0-0.5.9-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>openSUSE 12.1</td>
