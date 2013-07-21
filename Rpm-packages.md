@@ -140,7 +140,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/RedHat_RHEL-6/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/i686/libdxfrw0-0.5.9-1.1.i686.rpm"> i386 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/i686/libdxfrw0-0.5.9-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/x86_64/libdxfrw0-0.5.9-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>Mandriva 2011</td>
@@ -148,7 +148,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/MMandriva_2011/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2011/libmuparser2-2.2.2-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/Mandriva_2011/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/i686/libdxfrw0-0.5.9-1.1-mdv2011.0.i586.rpm"> i586 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/i586/libdxfrw0-0.5.9-1.1-mdv2011.0.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/x86_64/libdxfrw0-0.5.9-1.1-mdv2011.0.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>openSUSE 11.4</td>
@@ -164,7 +164,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_12.1/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td></td>
 <td></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/i686/libdxfrw0-0.5.9-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/i586/libdxfrw0-0.5.9-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/x86_64/libdxfrw0-0.5.9-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>openSUSE 12.2</td>
@@ -179,7 +179,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td></td>
 <td></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i686/libdxfrw0-0.5.9-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i586/libdxfrw0-0.5.9-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/x86_64/libdxfrw0-0.5.9-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>openSUSE Tumbleweed </td>
@@ -187,7 +187,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/openSUSE_Tumbleweed/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td></td>
 <td></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/i686/libdxfrw0-0.5.9-1.1.i586.rpm"> i586 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/i586/libdxfrw0-0.5.9-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/x86_64/libdxfrw0-0.5.9-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>source packages</td>
