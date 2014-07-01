@@ -124,7 +124,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td colspan="4">1.0.0</td><td colspan="3"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.0"> LibreCAD 1.0.0 </a></td></tr>
 
 <tr><td colspan="7"><h3>Dependencies needed by LibreCAD</h3>If not are present in your distribution</td></tr>
-<tr><td></td><td colspan="2">dxflib 2.5.0</td><td colspan="2">muparser 2.2.2</td><td colspan="2">libdxfrw 0.5.11</td></tr>
+<tr><td></td><td colspan="2">dxflib 2.5.0</td><td colspan="2">muparser 2.2.2</td><td colspan="2">libdxfrw 0.5.12</td></tr>
 
 <tr><td>Fedora 17</td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
