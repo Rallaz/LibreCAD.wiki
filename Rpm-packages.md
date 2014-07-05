@@ -38,6 +38,13 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/i686/librecad-devel-2.0.0rc3-1.2.i686.rpm"> i686-devel </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/x86_64/librecad-devel-2.0.0rc3-1.2.x86_64.rpm"> x86_64-devel </a></td></tr>
 
+<tr><td colspan="2">RedHat_RHEL-7</td>
+<td></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-7/x86_64/librecad-2.0.4-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/noarch/librecad-parts-2.0.4-1.1.noarch.rpm"> parts </a></td>
+<td></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/x86_64/librecad-devel-2.0.4-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
+
 <tr><td colspan="2">openSUSE 12.1</td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/i586/librecad-2.0.4-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/x86_64/librecad-2.0.4-1.1.x86_64.rpm"> x86_64 </a></td>
@@ -161,10 +168,18 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td>RedHat_RHEL-6</td>
 <td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/RedHat_RHEL-6/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://sourceforge.net/projects/rallaz.u/files/libs/RedHat_RHEL-6/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/libmuparser2-2.2.2-1.1.i386.rpm"> i386 </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/libmuparser2-2.2.2-1.1.i386.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/i686/libdxfrw0-0.5.12-1.1.i686.rpm"> i686 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/x86_64/libdxfrw0-0.5.12-1.1.x86_64.rpm"> x86_64 </a></td></tr>
+
+<tr><td>RedHat_RHEL-7</td>
+<td></td>
+<td></td>
+<td></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-7/libmuparser2-2.2.2-1.1.x86_64.rpm"> x86_64 </a></td>
+<td></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-7/x86_64/libdxfrw0-0.5.12-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>Mandriva 2011</td>
 <td><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.1/Mandriva_2011/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
