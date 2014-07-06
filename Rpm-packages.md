@@ -45,13 +45,6 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/x86_64/librecad-devel-2.0.4-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
 
-<tr><td colspan="2">openSUSE 12.1</td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/i586/librecad-2.0.4-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/x86_64/librecad-2.0.4-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/noarch/librecad-parts-2.0.4-1.1.noarch.rpm"> parts </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/i586/librecad-devel-2.0.4-1.1.i586.rpm"> i586-devel </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.1/x86_64/librecad-devel-2.0.4-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
-
 <tr><td colspan="2">openSUSE 12.2</td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/i586/librecad-2.0.4-1.1.i586.rpm"> i586 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/x86_64/librecad-2.0.4-1.1.x86_64.rpm"> x86_64 </a></td>
