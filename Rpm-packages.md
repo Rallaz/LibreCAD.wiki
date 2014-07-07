@@ -28,8 +28,8 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/i586/librecad-2.0.4-1.1-mdv2011.0.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/x86_64/librecad-2.0.4-1.1-mdv2011.0.x86_64.rpm"> x86_64 </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/noarch/librecad-parts-2.0.4-1.1-mdv2011.0.noarch.rpm"> parts </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/i586/librecad-devel-2.0.4-1.1-mdv2011.0.i586.rpm"> i586-devel </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/x86_64/librecad-devel-2.0.4-1.1-mdv2011.0.x86_64.rpm"> x86_64-devel </a></td></tr>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/i586/librecad-devel-2.0.4-1.1-mdv2011.0.i586.rpm"> i586-devel </a></td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Mandriva_2011/x86_64/librecad-devel-2.0.4-1.1-mdv2011.0.x86_64.rpm"> x86_64-devel </a></td></tr>
 
 <tr><td colspan="2">RedHat_RHEL-6</td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/RedHat_RHEL-6/i686/librecad-2.0.0rc3-1.2.i686.rpm"> i686 </a></td>
@@ -90,8 +90,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <tr><td colspan="2">Mandriva 2011</td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.3/Mandriva_2011/librecad-1.0.3-1.1-mdv2011.0.i586.rpm"> i586 </a></td>
 <td colspan="2"><a href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.3/Mandriva_2011/librecad-1.0.3-1.1.x86_64.rpm"> x86_64 </a></td>
-<td colspan="1"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.3/Mandriva_2011/librecad-parts-1.0.3-1.1-mdv2011.0.noarch.rpm"> parts </a></td>
-</tr>
+<td colspan="1"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.3/Mandriva_2011/librecad-parts-1.0.3-1.1-mdv2011.0.noarch.rpm"> parts </a></td></tr>
 
 <tr><td colspan="2">openSUSE 11.4</td>
 <td colspan="2"><a  href="http://sourceforge.net/projects/rallaz.u/files/LibreCAD-1.0.3/openSUSE_11.4/librecad-1.0.3-1.1.i586.rpm"> i586 </a></td>
@@ -131,7 +130,7 @@ parts rpm package is not necessary, it contains the LibreCAD example blocks
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
 <td></td>
 <td></td>
-<td</td>
+<td></td>
 <td></td></tr>
 
 <tr><td>Fedora 18</td>
