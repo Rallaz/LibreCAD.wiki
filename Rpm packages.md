@@ -1,5 +1,7 @@
 # LibreCAD rpm packages
 parts rpm package is not necessary, it contains the LibreCAD example blocks
+<p>Modern versions are in:
+http://download.opensuse.org/repositories/home:/Rallaz/
 <table>
 <tr><td colspan="7"><h2>LibreCAD 2.0.5 (Upd. 2014/09/06)</h2>requires Qt4, muparser & libdxfrw (see below) devel packages contains headers to develop plugins</td></tr>
 
