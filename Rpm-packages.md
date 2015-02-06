@@ -109,29 +109,6 @@ http://download.opensuse.org/repositories/home:/Rallaz/
 <tr><td colspan="7"><h3>Dependencies needed by LibreCAD</h3>If not are present in your distribution</td></tr>
 <tr><td></td><td colspan="2">dxflib 2.5.0</td><td colspan="2">muparser 2.2.2</td><td colspan="2">libdxfrw 0.5.12</td></tr>
 
-<tr><td>Fedora 17</td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/i686/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_17/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td></tr>
-
-<tr><td>Fedora 18</td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td></td>
-<td></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/libdxfrw0-0.5.12-1.1.i686.rpm"> i686 </a></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/libdxfrw0-0.5.12-1.1.x86_64.rpm"> x86_64 </a></td></tr>
-
-<tr><td>Fedora 19</td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/i686/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i686.rpm"> i686 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td></td>
-<td></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/i686/libdxfrw0-0.5.12-1.1.i686.rpm"> i686 </a></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/x86_64/libdxfrw0-0.5.12-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>Fedora 20</td>
 <td></td>
@@ -189,13 +166,6 @@ http://download.opensuse.org/repositories/home:/Rallaz/
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/i586/libdxfrw0-0.5.12-1.1.i586.rpm"> i586 </a></td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.2/x86_64/libdxfrw0-0.5.12-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
-<tr><td>openSUSE 12.3</td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i586/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.i586.rpm"> i586 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/x86_64/libdxflib-2_5_0_0_1-2.5.0.0.1-1.1.x86_64.rpm"> x86_64 </a></td>
-<td></td>
-<td></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/i586/libdxfrw0-0.5.12-1.1.i586.rpm"> i586 </a></td>
-<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_12.3/x86_64/libdxfrw0-0.5.12-1.1.x86_64.rpm"> x86_64 </a></td></tr>
 
 <tr><td>openSUSE 13.1</td>
 <td></td>
