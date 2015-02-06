@@ -42,6 +42,13 @@ http://download.opensuse.org/repositories/home:/Rallaz/
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_13.2/i586/librecad-devel-2.0.7-1.1.i586.rpm"> i586-devel </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_13.2/x86_64/librecad-devel-2.0.7-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
 
+<tr><td colspan="2">openSUSE Factory</td>
+<td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Factory/i586/librecad-2.0.7-1.1.i586.rpm"> i586 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Factory/x86_64/librecad-2.0.7-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Factory/noarch/librecad-parts-2.0.7-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Factory/i586/librecad-devel-2.0.7-1.1.i586.rpm"> i586-devel </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Factory/x86_64/librecad-devel-2.0.7-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
+
 
 <tr><td colspan="2">openSUSE Tumbleweed</td>
 <td><a href="http://download.opensuse.org/repositories/home:/Rallaz/openSUSE_Tumbleweed/i586/librecad-2.0.7-1.1.i586.rpm"> i586 </a></td>
