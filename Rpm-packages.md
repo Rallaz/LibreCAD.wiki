@@ -5,19 +5,6 @@ http://download.opensuse.org/repositories/home:/Rallaz/
 <table>
 <tr><td colspan="7"><h2>LibreCAD 2.0.7</h2>requires Qt4, muparser & libdxfrw (see below) devel packages contains headers to develop plugins</td></tr>
 
-<tr><td colspan="2">Fedora 18</td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/librecad-2.0.7-1.1.i686.rpm"> i686 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/librecad-2.0.7-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/noarch/librecad-parts-2.0.7-1.1.noarch.rpm"> parts </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/i686/librecad-devel-2.0.7-1.1.i686.rpm"> i686-devel </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_18/x86_64/librecad-devel-2.0.7-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
-
-<tr><td colspan="2">Fedora 19</td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/i686/librecad-2.0.7-1.1.i686.rpm"> i686 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/x86_64/librecad-2.0.7-1.1.x86_64.rpm"> x86_64 </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/noarch/librecad-parts-2.0.7-1.1.noarch.rpm"> parts </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/i686/librecad-devel-2.0.7-1.1.i686.rpm"> i686-devel </a></td>
-<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_19/x86_64/librecad-devel-2.0.7-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
 
 <tr><td colspan="2">Fedora 20</td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_20/i686/librecad-2.0.7-1.1.i686.rpm"> i686 </a></td>
@@ -25,6 +12,14 @@ http://download.opensuse.org/repositories/home:/Rallaz/
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_20/noarch/librecad-parts-2.0.7-1.1.noarch.rpm"> parts </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_20/i686/librecad-devel-2.0.7-1.1.i686.rpm"> i686-devel </a></td>
 <td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_20/x86_64/librecad-devel-2.0.7-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
+
+<tr><td colspan="2">Fedora 21</td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_21/i686/librecad-2.0.7-1.1.i686.rpm"> i686 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_21/x86_64/librecad-2.0.7-1.1.x86_64.rpm"> x86_64 </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_21/noarch/librecad-parts-2.0.7-1.1.noarch.rpm"> parts </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_21/i686/librecad-devel-2.0.7-1.1.i686.rpm"> i686-devel </a></td>
+<td><a  href="http://download.opensuse.org/repositories/home:/Rallaz/Fedora_21/x86_64/librecad-devel-2.0.7-1.1.x86_64.rpm"> x86_64-devel </a></td></tr>
+
 
 <tr><td colspan="2">RedHat_RHEL-7</td>
 <td></td>
